@@ -12,3 +12,4 @@ A production-ready, low-latency data pipeline demonstrating how to scale real-ti
 - **Languages:** Python 3.10+ (Expert async/multiprocessing mappings)
 - **Compute:** Ray Core, Polars, PyArrow
 - **Cloud Components:** AWS MSK (Kafka), Amazon EKS, Amazon Bedrock
+- 
